@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="https://discord.gg/jAPG7cQcrC">
+  <a href="https://discord.gg/78gzt3HqyN">
     <img src="https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join our Discord Server" />
   </a>
 </p>
@@ -186,6 +186,13 @@ NovaStream/
 | Metadata | Jikan API, AnimeThemes API |
 | Database | SQLite |
 | Installer | Inno Setup |
+
+## 💬 Community & Support
+
+Join the official **NovaStream Discord** (`#pc-download`, `#pc-patch-notes`, `#pc-bug-reports`, `#pc-support`):
+
+- **Join Server:** [discord.gg/78gzt3HqyN](https://discord.gg/78gzt3HqyN)
+- **Report a PC Bug:** Use `/bug` (select **PC (Windows)**) or the report button in `#pc-bug-reports`
 
 ## 🤝 Contributing
 
