@@ -2,12 +2,12 @@
 
 <img src="static/img/logo.png" alt="NovaStream Logo" width="110" />
 
-# NovaStream PC (`v2.5.1`)
+# NovaStream PC (`v2.6.0`)
 
-**Standalone Windows 10/11 anime streaming client with MPV + Anime4K 4K upscaling, Hindi Dub, 6 live themes, Wi-Fi QR LAN sync & real-time cloud sync.**  
+**Standalone Windows 10/11 anime streaming client with MPV + Anime4K 4K upscaling, Live Watch Party Rooms, Local Subtitles, 1-Tap Handoff & real-time cloud sync.**  
 *Built by Zaid (`Whitedevil964`) — ad-free, fast, and synced seamlessly with NovaStream Mobile.*
 
-[![Version](https://img.shields.io/badge/Version-v2.5.1-E11D48?style=for-the-badge)](https://github.com/Whitedevil964/NovaStream/releases/tag/v2.5.1)
+[![Version](https://img.shields.io/badge/Version-v2.6.0-E11D48?style=for-the-badge)](https://github.com/Whitedevil964/NovaStream/releases/tag/v2.6.0)
 [![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20(64--bit)-06B6D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Whitedevil964/NovaStream/releases/latest)
 [![Website](https://img.shields.io/badge/Website-nova--stream.app-6D28D9?style=for-the-badge)](https://www.nova-stream.app)
 [![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/jQ2xYVj77r)
@@ -36,9 +36,14 @@
 
 ---
 
-## Highlights & Features (`v2.5.1`)
+## Highlights & Features (`v2.6.0`)
 
-### 🚀 New in `v2.5.1` — In-App Auto-Updater & Telemetry
+### 🎉 New in `v2.6.0` — Watch Party, Local Subtitles & 1-Tap Handoff
+- **Live Watch Party Rooms:** Create or join 6-character rooms right inside the player with synced Play/Pause/Seek, live member count, and `@username` chat across PC & Mobile.
+- **Local Video + External Subtitles:** Open any `.mp4` / `.mkv` / `.webm` file from Library with optional `.srt` / `.ass` subtitles in MPV + Anime4K.
+- **Active 1-Tap PC ↔ Mobile Handoff:** Send your active episode & timestamp straight to your phone, or resume from your phone with one click.
+
+### 🚀 `v2.5.1` — In-App Auto-Updater & Telemetry
 - **One-Click In-App Auto-Updater:** Checks GitHub Releases automatically (or via **Settings → Check for Updates**), renders clean formatted release notes, downloads `NovaStream_Setup.exe` with live progress, and launches the installer directly.
 - **Zero-Elevation User Data Storage:** Packaged Windows installs store SQLite data, downloads, and MPV shader cache safely inside `%LOCALAPPDATA%\NovaStream`.
 - **Live Telemetry:** Anonymous install & active presence sync alongside NovaStream Mobile.
@@ -62,6 +67,6 @@
 
 ## Installation
 
-1. Download **`NovaStream_Setup.exe`** (`v2.5.1`) from the **[Releases page](https://github.com/Whitedevil964/NovaStream/releases/tag/v2.5.1)** or **[nova-stream.app](https://www.nova-stream.app)**.
+1. Download **`NovaStream_Setup.exe`** (`v2.6.0`) from the **[Releases page](https://github.com/Whitedevil964/NovaStream/releases/tag/v2.6.0)** or **[nova-stream.app](https://www.nova-stream.app)**.
 2. Run `NovaStream_Setup.exe` (bundles everything: runtime, MPV + Anime4K shaders, `ffmpeg`, `deno`, and `node` — no external setup required).
 
