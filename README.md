@@ -2,12 +2,12 @@
 
 <img src="static/img/logo.png" alt="NovaStream Logo" width="110" />
 
-# NovaStream PC (`v2.6.3`)
+# NovaStream PC (`v2.6.4`)
 
 **Standalone Windows 10/11 anime streaming client with MPV + Anime4K 4K upscaling, Live Watch Party Rooms, Verified 100K XP Ranks, Local Subtitles & 1-Tap Handoff.**  
 *Built by Zaid (`Whitedevil964`) — ad-free, fast, and synced seamlessly with NovaStream Mobile.*
 
-[![Version](https://img.shields.io/badge/Version-v2.6.3-E11D48?style=for-the-badge)](https://github.com/Whitedevil964/NovaStream/releases/tag/v2.6.3)
+[![Version](https://img.shields.io/badge/Version-v2.6.4-E11D48?style=for-the-badge)](https://github.com/Whitedevil964/NovaStream/releases/tag/v2.6.4)
 [![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20(64--bit)-06B6D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Whitedevil964/NovaStream/releases/latest)
 [![Website](https://img.shields.io/badge/Website-nova--stream.app-6D28D9?style=for-the-badge)](https://www.nova-stream.app)
 [![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/jQ2xYVj77r)
@@ -36,9 +36,14 @@
 
 ---
 
-## Highlights & Features (`v2.6.3`)
+## Highlights & Features (`v2.6.4`)
 
-### 🛡️ New in `v2.6.3` — Season 2 Leaderboard Reset & Stricter Anti-Cheat
+### 🇮🇳 New in `v2.6.4` — Unified Discover + Hindi Dub, 18+ Filter & 1000+ Episode Fix
+- **Hindi Dub Merged Into Discover:** Browse **`🇮🇳 Hindi Dub`** right inside **Discover**, featuring the **`🇮🇳 Newly Dubbed in Hindi`** shelf and **`Also Available in Hindi Dub →`** cross-links on Anime Detail modals, plus **`Download Unwatched`** batch queuing.
+- **18+ / Mature Filter & Settings Toggle:** Added **All / Series / Movies / `🔞 18+ / Mature`** filters in Hindi Dub gated by **Settings → `Show 18+ / Mature Hindi Content`** (default OFF, filtering mature titles out of catalog & search when disabled while keeping family titles like *Shin-chan* visible).
+- **Fixed Long-Running Episode Lists (`1180+`):** Fixed ongoing anime episode numbering (e.g., *One Piece*) using AniList `nextAiringEpisode`, parsed explicit episode numbers cleanly, and added `1–100` episode range chunks.
+
+### 🛡️ `v2.6.3` — Season 2 Leaderboard Reset & Stricter Anti-Cheat
 - **Fresh Season 2 Leaderboard (`leaderboard_v2`):** Clears legacy inflated scores so only verified `v2.6.3+` players compete.
 - **5-Minute Playback Floor & 24 Eps/Day Cap:** Requires `>= 300s` real playback, tightens bulk-burst filtering, and clamps leaderboard uploads to mathematical upper bounds.
 
