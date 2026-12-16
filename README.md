@@ -2,12 +2,12 @@
 
 <img src="static/img/logo.png" alt="NovaStream Logo" width="110" />
 
-# NovaStream PC (`v2.6.2`)
+# NovaStream PC (`v2.6.3`)
 
 **Standalone Windows 10/11 anime streaming client with MPV + Anime4K 4K upscaling, Live Watch Party Rooms, Verified 100K XP Ranks, Local Subtitles & 1-Tap Handoff.**  
 *Built by Zaid (`Whitedevil964`) — ad-free, fast, and synced seamlessly with NovaStream Mobile.*
 
-[![Version](https://img.shields.io/badge/Version-v2.6.2-E11D48?style=for-the-badge)](https://github.com/Whitedevil964/NovaStream/releases/tag/v2.6.2)
+[![Version](https://img.shields.io/badge/Version-v2.6.3-E11D48?style=for-the-badge)](https://github.com/Whitedevil964/NovaStream/releases/tag/v2.6.3)
 [![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20(64--bit)-06B6D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Whitedevil964/NovaStream/releases/latest)
 [![Website](https://img.shields.io/badge/Website-nova--stream.app-6D28D9?style=for-the-badge)](https://www.nova-stream.app)
 [![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/jQ2xYVj77r)
@@ -36,9 +36,13 @@
 
 ---
 
-## Highlights & Features (`v2.6.2`)
+## Highlights & Features (`v2.6.3`)
 
-### 🎨 New in `v2.6.2` — 4 Anime Themes & Custom Theme Studio
+### 🛡️ New in `v2.6.3` — Season 2 Leaderboard Reset & Stricter Anti-Cheat
+- **Fresh Season 2 Leaderboard (`leaderboard_v2`):** Clears legacy inflated scores so only verified `v2.6.3+` players compete.
+- **5-Minute Playback Floor & 24 Eps/Day Cap:** Requires `>= 300s` real playback, tightens bulk-burst filtering, and clamps leaderboard uploads to mathematical upper bounds.
+
+### 🎨 `v2.6.2` — 4 Anime Themes & Custom Theme Studio
 - **4 New Presets (10 Total):** **Shadow Monarch**, **Sakura Blossom**, **Cyberpunk Neon**, and **Nichirin Gold**.
 - **Custom Theme Studio:** Pick your own live `Primary`, `Secondary`, `Background`, `Surface`, and `Dark/Light Text` palette in **Settings → Theme & Appearance** (synced with Mobile).
 
@@ -76,6 +80,6 @@
 
 ## Installation
 
-1. Download **`NovaStream_Setup.exe`** (`v2.6.2`) from the **[Releases page](https://github.com/Whitedevil964/NovaStream/releases/tag/v2.6.2)** or **[nova-stream.app](https://www.nova-stream.app)**.
+1. Download **`NovaStream_Setup.exe`** (`v2.6.3`) from the **[Releases page](https://github.com/Whitedevil964/NovaStream/releases/tag/v2.6.3)** or **[nova-stream.app](https://www.nova-stream.app)**.
 2. Run `NovaStream_Setup.exe` (bundles everything: runtime, MPV + Anime4K shaders, `ffmpeg`, `deno`, and `node` — no external setup required).
 
