@@ -2,12 +2,12 @@
 
 <img src="static/img/logo.png" alt="NovaStream Logo" width="110" />
 
-# NovaStream PC (`v2.6.0`)
+# NovaStream PC (`v2.6.1`)
 
-**Standalone Windows 10/11 anime streaming client with MPV + Anime4K 4K upscaling, Live Watch Party Rooms, Local Subtitles, 1-Tap Handoff & real-time cloud sync.**  
+**Standalone Windows 10/11 anime streaming client with MPV + Anime4K 4K upscaling, Live Watch Party Rooms, Verified 100K XP Ranks, Local Subtitles & 1-Tap Handoff.**  
 *Built by Zaid (`Whitedevil964`) — ad-free, fast, and synced seamlessly with NovaStream Mobile.*
 
-[![Version](https://img.shields.io/badge/Version-v2.6.0-E11D48?style=for-the-badge)](https://github.com/Whitedevil964/NovaStream/releases/tag/v2.6.0)
+[![Version](https://img.shields.io/badge/Version-v2.6.1-E11D48?style=for-the-badge)](https://github.com/Whitedevil964/NovaStream/releases/tag/v2.6.1)
 [![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20(64--bit)-06B6D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Whitedevil964/NovaStream/releases/latest)
 [![Website](https://img.shields.io/badge/Website-nova--stream.app-6D28D9?style=for-the-badge)](https://www.nova-stream.app)
 [![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/jQ2xYVj77r)
@@ -36,9 +36,14 @@
 
 ---
 
-## Highlights & Features (`v2.6.0`)
+## Highlights & Features (`v2.6.1`)
 
-### 🎉 New in `v2.6.0` — Watch Party, Local Subtitles & 1-Tap Handoff
+### 🏆 New in `v2.6.1` — Verified Anti-Cheat XP, 100K Ranks & Rare Drops
+- **Verified Playback Anti-Cheat:** Manual "Mark Watched" no longer farms XP or watch hours; requires real playback (`>= 120s`), filters bulk bursts, and awards `✓` **100% Verified** badges on the Leaderboard.
+- **12-Tier Mid-Hard Ladder (up to 100,000 XP):** Climb from *Academy Student* (`0 XP`) to *Eternal Otaku God* (`100,000 XP`) with glowing rank frames.
+- **5% Rare Drops, Streak Freezes & Heatmap Palettes:** Surprise cosmetic drops on verified episodes, automatic Streak Freezes, **Weekend 2x XP**, **Near-Miss Discover Bar**, and 5 Heatmap palettes.
+
+### 🎉 `v2.6.0` — Watch Party, Local Subtitles & 1-Tap Handoff
 - **Live Watch Party Rooms:** Create or join 6-character rooms right inside the player with synced Play/Pause/Seek, live member count, and `@username` chat across PC & Mobile.
 - **Local Video + External Subtitles:** Open any `.mp4` / `.mkv` / `.webm` file from Library with optional `.srt` / `.ass` subtitles in MPV + Anime4K.
 - **Active 1-Tap PC ↔ Mobile Handoff:** Send your active episode & timestamp straight to your phone, or resume from your phone with one click.
@@ -67,6 +72,6 @@
 
 ## Installation
 
-1. Download **`NovaStream_Setup.exe`** (`v2.6.0`) from the **[Releases page](https://github.com/Whitedevil964/NovaStream/releases/tag/v2.6.0)** or **[nova-stream.app](https://www.nova-stream.app)**.
+1. Download **`NovaStream_Setup.exe`** (`v2.6.1`) from the **[Releases page](https://github.com/Whitedevil964/NovaStream/releases/tag/v2.6.1)** or **[nova-stream.app](https://www.nova-stream.app)**.
 2. Run `NovaStream_Setup.exe` (bundles everything: runtime, MPV + Anime4K shaders, `ffmpeg`, `deno`, and `node` — no external setup required).
 
